@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vidyora — AI School Operating System</title>
+  <meta name="description" content="Prototype: multi-school management system with AI and voice at every step.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23f04e23'/%3E%3Cpath d='M9 10.5l7 12.5 7-12.5' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- framework -->
+  <script src="js/core.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/ai.js"></script>
+
+  <!-- modules (each file calls V.register) -->
+  <script src="js/modules/dashboard.js"></script>
+  <script src="js/modules/students.js"></script>
+  <!-- students & academics -->
+  <script src="js/modules/admissions.js"></script>
+  <script src="js/modules/attendance.js"></script>
+  <script src="js/modules/wellbeing.js"></script>
+  <script src="js/modules/health.js"></script>
+  <script src="js/modules/timetable.js"></script>
+  <script src="js/modules/exams.js"></script>
+  <script src="js/modules/lms.js"></script>
+  <script src="js/modules/library.js"></script>
+  <!-- residential, people, finance -->
+  <script src="js/modules/hostel.js"></script>
+  <script src="js/modules/hr.js"></script>
+  <script src="js/modules/payroll.js"></script>
+  <script src="js/modules/fees.js"></script>
+  <script src="js/modules/accounts.js"></script>
+  <script src="js/modules/inventory.js"></script>
+  <!-- campus & safety -->
+  <script src="js/modules/transport.js"></script>
+  <script src="js/modules/security.js"></script>
+  <script src="js/modules/facilities.js"></script>
+  <!-- engagement & governance -->
+  <script src="js/modules/communication.js"></script>
+  <script src="js/modules/feedback.js"></script>
+  <script src="js/modules/calendar.js"></script>
+  <script src="js/modules/parentapp.js"></script>
+  <script src="js/modules/reports.js"></script>
+  <script src="js/modules/compliance.js"></script>
+  <script src="js/modules/automations.js"></script>
+  <script src="js/modules/settings.js"></script>
+
+  <!-- shell + boot (must be last) -->
+  <script src="js/app.js"></script>
+</body>
+</html>
